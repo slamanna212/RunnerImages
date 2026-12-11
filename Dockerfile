@@ -13,7 +13,7 @@ RUN CGO_ENABLED=1 go install -tags extended github.com/gohugoio/hugo \
 
 # GitHub's supported ARC image supplies the runner, container hooks, Docker CLI,
 # Buildx, runner user (UID 1001), and /home/runner/run.sh contract.
-FROM ghcr.io/actions/actions-runner:2.338.2@sha256:759a1d94a15b05941aba5196974ff43fe15b4cbba29b694b35cbc32a1166b232 AS runner-base
+FROM ghcr.io/actions/actions-runner:2.339.0@sha256:10b27a808cadac719f97ba54e0aad3f97de2809fae33a9d7c0e7173147952359 AS runner-base
 
 USER root
 
